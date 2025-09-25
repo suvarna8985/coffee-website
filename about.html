@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+#about {
+  position: relative;
+  background-image: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: white;
+  padding: 60px 20px;
+}
+
+/* Overlay */
+#about::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* 50% black */
+  z-index: 1;
+}
+
+/* Text stays above overlay */
+#about .container {
+  position: relative;
+  z-index: 2;
+}
+</style>
+
+</head>
+<body>
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Us</h2>
+      <p>
+        Welcome to <strong>Suvarna Cafe</strong> — your cozy neighborhood café that’s all about the aroma of freshly brewed coffee, warm vibes, and authentic experiences. Since opening our doors in 2020, we've served thousands of happy customers who come to us for our signature blends, friendly service, and relaxing ambiance.
+      </p>
+      <p>
+        We believe that coffee is more than a drink — it's a ritual, a conversation starter, and a way to connect. Whether you're grabbing a cup to go or settling in for a long chat with friends, we make every cup with passion.
+      </p>
+      <ul class="list-unstyled">
+        <li>✅ 100% organic and fair-trade beans</li>
+        <li>✅ Freshly baked pastries every morning</li>
+        <li>✅ Locally sourced milk and ingredients</li>
+        <li>✅ Free Wi-Fi and cozy indoor seating</li>
+      </ul>
+    </div>
+  </section>
+
+
+
+</body>
+</html>
